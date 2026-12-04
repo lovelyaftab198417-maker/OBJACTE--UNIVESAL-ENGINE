@@ -1,0 +1,8 @@
+/target/
+/\.venv/
+/.venv-linux/
+**/__pycache__/
+*.py[cod]
+/web/node_modules/
+/web/dist/
+/outputs/
